@@ -1,0 +1,717 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio cá nhân Vũ Văn Hải - Digital Marketing, Content, SEO và AI Marketing.">
+  <meta name="theme-color" content="#101b30">
+
+  <title>Vũ Văn Hải | Digital Marketing</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --dark: #101b30;
+      --blue: #4169e1;
+      --text: #25334a;
+      --muted: #6b7890;
+      --white: #ffffff;
+      --border: #e4e9f2;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
+    }
+
+    body {
+      font-family: "Be Vietnam Pro", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1120px, 90%);
+      margin: auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(255, 255, 255, 0.95);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(12px);
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      min-height: 76px;
+      gap: 20px;
+    }
+
+    .logo {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--dark);
+    }
+
+    .logo span {
+      color: var(--blue);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .nav-links a:hover {
+      color: var(--blue);
+    }
+
+    .hero {
+      background:
+        radial-gradient(circle at 85% 20%, #294b91 0, transparent 30%),
+        var(--dark);
+      color: white;
+      padding: 110px 0 100px;
+    }
+
+    .hero-content {
+      max-width: 780px;
+    }
+
+    .eyebrow {
+      color: #8eafff;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: clamp(38px, 6vw, 66px);
+      line-height: 1.2;
+      letter-spacing: -2px;
+      margin: 22px 0;
+    }
+
+    h1 span {
+      color: #8eafff;
+    }
+
+    .hero p {
+      max-width: 650px;
+      color: #c6d0e0;
+      font-size: 16px;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 32px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 13px 22px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      transition: 0.2s;
+    }
+
+    .btn-primary {
+      background: var(--blue);
+      color: white;
+    }
+
+    .btn-primary:hover {
+      background: #3155c7;
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      border: 1px solid #61708a;
+      color: white;
+    }
+
+    .btn-outline:hover {
+      border-color: white;
+    }
+
+    section {
+      padding: 85px 0;
+    }
+
+    .section-heading {
+      max-width: 650px;
+      margin-bottom: 38px;
+    }
+
+    .section-heading .eyebrow {
+      color: var(--blue);
+    }
+
+    h2 {
+      font-size: clamp(27px, 4vw, 38px);
+      line-height: 1.4;
+      color: var(--dark);
+      margin: 12px 0;
+      letter-spacing: -1px;
+    }
+
+    .section-heading p,
+    .about-text p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 50px;
+      align-items: start;
+    }
+
+    .about-text p + p {
+      margin-top: 16px;
+    }
+
+    .principles {
+      display: grid;
+      gap: 14px;
+    }
+
+    .principle {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+    }
+
+    .principle h3 {
+      font-size: 15px;
+      color: var(--dark);
+      margin-bottom: 5px;
+    }
+
+    .principle p {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .skills {
+      background: white;
+    }
+
+    .skill-grid,
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .skill-card,
+    .project-card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px;
+      transition: 0.2s;
+    }
+
+    .skill-card:hover,
+    .project-card:hover {
+      transform: translateY(-4px);
+      border-color: #a9bdf5;
+      box-shadow: 0 12px 30px rgba(16, 27, 48, 0.05);
+    }
+
+    .skill-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: #edf2ff;
+      color: var(--blue);
+      font-size: 20px;
+      margin-bottom: 18px;
+    }
+
+    .skill-card h3,
+    .project-card h3 {
+      font-size: 16px;
+      color: var(--dark);
+      margin-bottom: 10px;
+    }
+
+    .skill-card p,
+    .project-card p {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .projects {
+      background: #f5f7fb;
+    }
+
+    .project-card {
+      background: white;
+    }
+
+    .project-number {
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 18px;
+    }
+
+    .tag {
+      font-size: 10px;
+      font-weight: 600;
+      padding: 5px 9px;
+      border-radius: 20px;
+      background: #edf2ff;
+      color: #3656a7;
+    }
+
+    .learning {
+      background: white;
+    }
+
+    .learning-box {
+      background: var(--dark);
+      color: white;
+      padding: 42px;
+      border-radius: 18px;
+    }
+
+    .learning-box h2 {
+      color: white;
+    }
+
+    .learning-box p {
+      color: #c6d0e0;
+      max-width: 750px;
+      font-size: 14px;
+    }
+
+    .contact {
+      background: var(--dark);
+      color: white;
+      text-align: center;
+    }
+
+    .contact h2 {
+      color: white;
+    }
+
+    .contact p {
+      color: #c6d0e0;
+      max-width: 600px;
+      margin: 0 auto;
+      font-size: 14px;
+    }
+
+    .contact .buttons {
+      justify-content: center;
+    }
+
+    footer {
+      background: #0b1323;
+      color: #9aa9c2;
+      text-align: center;
+      padding: 22px;
+      font-size: 12px;
+    }
+
+    @media (max-width: 800px) {
+      .nav {
+        flex-wrap: wrap;
+        padding: 15px 0;
+      }
+
+      .nav-links {
+        width: 100%;
+        justify-content: space-between;
+        gap: 12px;
+        font-size: 11px;
+      }
+
+      .hero {
+        padding: 75px 0;
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+
+      .skill-grid,
+      .project-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .learning-box {
+        padding: 28px;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .skill-grid,
+      .project-grid {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 60px 0;
+      }
+
+      h1 {
+        letter-spacing: -1px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <nav class="container nav">
+      <a href="#home" class="logo">VU VAN HAI<span>.</span></a>
+
+      <div class="nav-links">
+        <a href="#about">Giới thiệu</a>
+        <a href="#skills">Kỹ năng</a>
+        <a href="#projects">Dự án</a>
+        <a href="#contact">Liên hệ</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content">
+          <div class="eyebrow">Digital Marketing Portfolio</div>
+
+          <h1>
+            Biến tư duy<br>
+            marketing thành<br>
+            <span>giá trị thực tế.</span>
+          </h1>
+
+          <p>
+            Tôi là Vũ Văn Hải, một Digital Marketer theo đuổi tư duy
+            chiến lược, sáng tạo nội dung và ứng dụng AI để xây dựng
+            những giải pháp marketing có thể triển khai và đo lường.
+          </p>
+
+          <div class="buttons">
+            <a href="#projects" class="btn btn-primary">
+              Khám phá dự án
+            </a>
+
+            <a href="#about" class="btn btn-outline">
+              Tìm hiểu về tôi
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">About me</div>
+          <h2>Marketing không chỉ là sáng tạo. Đó là giải quyết vấn đề.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              Tôi đang phát triển sự nghiệp trong lĩnh vực Digital Marketing,
+              với định hướng kết hợp giữa tư duy kinh doanh, khả năng sáng tạo
+              và phân tích dữ liệu.
+            </p>
+
+            <p>
+              Trong quá trình học tập và tham gia các dự án thực tế,
+              tôi có cơ hội tiếp cận nhiều lĩnh vực như thương mại điện tử,
+              bán lẻ, sản phẩm tiêu dùng và nội dung truyền thông.
+            </p>
+
+            <p>
+              Tôi đặc biệt quan tâm đến cách AI có thể hỗ trợ nghiên cứu,
+              sản xuất nội dung, tối ưu quy trình và giúp người làm marketing
+              đưa ra quyết định tốt hơn.
+            </p>
+          </div>
+
+          <div class="principles">
+            <div class="principle">
+              <h3>01. Tư duy thực tế</h3>
+              <p>Ưu tiên giải pháp phù hợp mục tiêu, khách hàng và nguồn lực.</p>
+            </div>
+
+            <div class="principle">
+              <h3>02. Học hỏi liên tục</h3>
+              <p>Không ngừng cập nhật kiến thức và phát triển năng lực chuyên môn.</p>
+            </div>
+
+            <div class="principle">
+              <h3>03. Marketing có đo lường</h3>
+              <p>Quan tâm đến dữ liệu, hiệu quả và khả năng cải thiện qua thử nghiệm.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Core capabilities</div>
+          <h2>Những lĩnh vực tôi đang phát triển</h2>
+          <p>
+            Tập trung vào các kỹ năng có thể kết nối với nhau để hỗ trợ
+            hoạt động marketing từ nghiên cứu đến đo lường.
+          </p>
+        </div>
+
+        <div class="skill-grid">
+          <article class="skill-card">
+            <div class="skill-icon">✦</div>
+            <h3>Content Marketing</h3>
+            <p>
+              Phát triển ý tưởng, nội dung đa kênh, thông điệp thương hiệu
+              và nội dung hướng đến chuyển đổi.
+            </p>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon">⌕</div>
+            <h3>SEO & Website</h3>
+            <p>
+              Nghiên cứu từ khóa, tối ưu nội dung tìm kiếm và phát triển
+              trải nghiệm website.
+            </p>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon">↗</div>
+            <h3>Digital Advertising</h3>
+            <p>
+              Tiếp cận các nền tảng quảng cáo số, theo dõi KPI và
+              phân tích cơ hội tối ưu chiến dịch.
+            </p>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon">▦</div>
+            <h3>Marketing Analytics</h3>
+            <p>
+              Tìm hiểu dữ liệu, đo lường hiệu quả và chuyển các phát hiện
+              thành hành động marketing.
+            </p>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon">✧</div>
+            <h3>AI Marketing</h3>
+            <p>
+              Ứng dụng AI trong nghiên cứu, xây dựng nội dung và
+              hỗ trợ công việc marketing.
+            </p>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon">⟳</div>
+            <h3>Automation</h3>
+            <p>
+              Tìm kiếm cơ hội tự động hóa các công việc lặp lại
+              và xây dựng quy trình làm việc hiệu quả.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects" id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Selected projects</div>
+          <h2>Các lĩnh vực và dự án tiêu biểu</h2>
+          <p>
+            Một số lĩnh vực tôi đã tiếp cận trong quá trình học tập,
+            thực hành và tham gia các hoạt động marketing.
+          </p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-number">PROJECT 01</div>
+            <h3>Marketing thương mại điện tử</h3>
+            <p>
+              Nội dung sản phẩm, truyền thông đa kênh và hoạt động
+              marketing cho lĩnh vực đồ chơi trẻ em.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Content</span>
+              <span class="tag">E-commerce</span>
+              <span class="tag">Social Media</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-number">PROJECT 02</div>
+            <h3>Marketing sản phẩm công nghệ</h3>
+            <p>
+              Xây dựng nội dung, định hướng hình ảnh thương hiệu
+              và truyền thông cho phụ kiện điện thoại.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Branding</span>
+              <span class="tag">Content</span>
+              <span class="tag">E-commerce</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-number">PROJECT 03</div>
+            <h3>Marketing ngành ô tô</h3>
+            <p>
+              Tiếp cận hoạt động xây dựng nội dung video, truyền thông
+              sản phẩm và hỗ trợ bán hàng trong lĩnh vực ô tô.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Video Content</span>
+              <span class="tag">Social Media</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-number">PROJECT 04</div>
+            <h3>Marketing sản phẩm tiêu dùng</h3>
+            <p>
+              Phát triển nội dung giới thiệu sản phẩm và chăm sóc khách hàng
+              trong các lĩnh vực trà và sản phẩm thảo dược.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Copywriting</span>
+              <span class="tag">Customer Care</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-number">PROJECT 05</div>
+            <h3>Thực tập Digital Marketing</h3>
+            <p>
+              Trải nghiệm môi trường làm việc tại Novamin và phát triển
+              kiến thức, kỹ năng marketing trong quá trình thực tập.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Marketing</span>
+              <span class="tag">Internship</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-number">PROJECT 06</div>
+            <h3>AI hỗ trợ Digital Marketing</h3>
+            <p>
+              Tìm hiểu cách ứng dụng AI để hỗ trợ nghiên cứu,
+              sản xuất nội dung và thiết kế quy trình marketing.
+            </p>
+            <div class="tag-list">
+              <span class="tag">AI</span>
+              <span class="tag">Automation</span>
+              <span class="tag">Analytics</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="learning">
+      <div class="container">
+        <div class="learning-box">
+          <div class="eyebrow">My learning journey</div>
+
+          <h2>Tôi tin rằng năng lực được xây dựng qua thực hành.</h2>
+
+          <p>
+            Mỗi dự án là một cơ hội để hiểu sâu hơn về khách hàng,
+            thị trường và cách marketing tạo ra giá trị.
+            Tôi đang tiếp tục phát triển các kỹ năng SEO, phân tích dữ liệu,
+            chiến lược nội dung và ứng dụng AI vào công việc thực tế.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="eyebrow">Let's connect</div>
+
+        <h2>Cùng kết nối và tạo ra giá trị.</h2>
+
+        <p>
+          Tôi luôn sẵn sàng học hỏi, trao đổi kiến thức và khám phá
+          những cơ hội hợp tác trong lĩnh vực Digital Marketing.
+        </p>
+
+        <div class="buttons">
+          <!-- Thay # bằng đường dẫn liên hệ thực tế của bạn -->
+          <a href="#contact" class="btn btn-primary">
+            Kết nối với tôi
+          </a>
+        </div>
+
+        <p style="margin-top: 25px; font-size: 12px;">
+          Thông tin liên hệ sẽ được cập nhật tại đây.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Vũ Văn Hải · Digital Marketing Portfolio</p>
+    <p>Learning. Creating. Growing.</p>
+  </footer>
+
+</body>
+</html>
